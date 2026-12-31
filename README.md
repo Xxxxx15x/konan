@@ -10,7 +10,7 @@ cp .env.example .env
 npm start
 ```
 
-املأ `TELEGRAM_BOT_TOKEN` وبيانات المزود في ملف `.env`.
+املأ `TELEGRAM_BOT_TOKEN` وبيانات المزود في ملف `.env` على جهازك فقط. لا ترسل التوكن أو مفتاح API في المحادثات ولا ترفع ملف `.env` إلى GitHub؛ الملف مستثنى من Git عبر `.gitignore`. يتطلب التشغيل Node.js 20.6 أو أحدث.
 
 ## الأوامر
 
